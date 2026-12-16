@@ -1,1 +1,3 @@
 Card Deal Pro v1.6 Quick Intake. Replace all seven files in existing GitHub Pages repo. Back up history first. No API keys or paid services. Photo button copies prompt; attach photos directly in ChatGPT. Dictate using keyboard microphone. Barcode scanner requires browser BarcodeDetector and camera permission; fallback to manual cert. Auto mode requires review and confirmation. Reuse research only for exact match and fresh comps. Dealer session is local. Multiple photos: paste array into Bundle batch response and select matching mode. Mixed modes require separate batches. Browser/device testing required.
+
+Version 1.6.2: ChatGPT-first intake. Copy Project instructions from setup; paste JSON via top button. Browser testing pending.
