@@ -5,3 +5,5 @@ Quick presets change return and minimum profit. Multiple comps: enter plain USD 
 v1.3 AI handoff: expand Ask ChatGPT, choose a task, paste the copied prompt into ChatGPT and submit. If clipboard or popup is blocked, expand Preview / edit prompt and copy/open manually. No API key, no automatic research or answer import. Public eBay and SportsCardsPro research depends on ChatGPT web access. Existing history and bundle keys unchanged. Dealer notes are not included in AI prompts. Review prompts before sending if desired.
 
 Version 1.4: Research & analyze copies a structured prompt; paste response, review and confirm exact identity before applying. Unknown prices clear fields. Dealer view hides profit and ceiling. History export is JSON (restore not included). No API.
+
+Version 1.4.1 — Quick Decision AI: all seven AI tasks and Research & analyze use a shared verdict-first prompt with counteroffer immediately below, maximum price, profit and ROI. Structured import schema unchanged; unsupported import prices remain null. Replace all seven files at the same repository root and URL; storage keys unchanged. Reload online twice if needed. No API or added cost.
